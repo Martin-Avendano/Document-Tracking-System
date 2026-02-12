@@ -3,12 +3,12 @@ dns.setServers(["8.8.8.8", "8.8.4.4"]);
 require('dotenv').config();
 
 const express = require('express');
+const cors = require('cors'); // 1. Import it
 const mongoose = require('mongoose');
 const documents = require('./routes/document');
 
-
-//express app
 const app = express();
+app.use(cors());
 
 //middleware
 app.use(express.json());
