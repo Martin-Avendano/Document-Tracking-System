@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* You can define your 'pop-red' brand color here for UI/UX consistency */
+@theme {
+  --color-pop-red: #D3401B;
+}
